@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Die Bücher-Stube · Kloster Knechtsteden</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --parchment:  #F9F6F0;
+      --stone:      #3D3530;
+      --warm-brown: #8B6F5E;
+      --dark-red:   #6B2D2D;
+      --light-line: #D8CBBF;
+    }
+
+    body {
+      background-color: var(--parchment);
+      color: var(--stone);
+      font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+      line-height: 1.75;
+      font-size: 1.05rem;
+    }
+
+    /* ── Header ── */
+    header {
+      text-align: center;
+      padding: 3.5rem 1.5rem 2rem;
+      border-bottom: 1px solid var(--light-line);
+    }
+
+    .eyebrow {
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--warm-brown);
+      font-family: system-ui, sans-serif;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-size: clamp(1.9rem, 5vw, 3rem);
+      font-weight: 400;
+      color: var(--stone);
+      line-height: 1.2;
+    }
+
+    h1 em {
+      font-style: normal;
+      color: var(--dark-red);
+    }
+
+    .ornament {
+      display: block;
+      margin: 1.25rem auto 0;
+      color: var(--dark-red);
+      font-size: 1.1rem;
+      letter-spacing: 0.5em;
+      user-select: none;
+    }
+
+    /* ── Main container ── */
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    /* ── Intro block ── */
+    .intro {
+      padding: 2.5rem 0 2rem;
+      text-align: center;
+    }
+
+    .location-tag {
+      font-family: system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: var(--warm-brown);
+      letter-spacing: 0.08em;
+      margin-bottom: 1.25rem;
+    }
+
+    .intro p {
+      font-size: 1.07rem;
+      color: var(--stone);
+    }
+
+    .intro p + p {
+      margin-top: 1rem;
+    }
+
+
+
+    /* ── Divider ── */
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin: 0.5rem 0 2rem;
+    }
+    .divider::before,
+    .divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--light-line);
+    }
+    .divider span {
+      color: var(--dark-red);
+      font-size: 0.85rem;
+      user-select: none;
+    }
+
+    /* ── Photo ── */
+    .photo-block {
+      margin: 0 0 2.5rem;
+    }
+
+    .photo-block img {
+      display: block;
+      width: 100%;
+      border-radius: 3px;
+      box-shadow: 0 4px 18px rgba(61,53,48,0.15);
+    }
+
+    .photo-caption {
+      font-family: system-ui, sans-serif;
+      font-size: 0.75rem;
+      color: var(--warm-brown);
+      text-align: center;
+      margin-top: 0.6rem;
+      letter-spacing: 0.04em;
+    }
+
+    /* ── Body text ── */
+    .body-text p {
+      margin-bottom: 1.2rem;
+    }
+
+
+
+    /* ── Footer ── */
+    footer {
+      border-top: 1px solid var(--light-line);
+      text-align: center;
+      padding: 2rem 1.5rem;
+      font-family: system-ui, sans-serif;
+      font-size: 0.75rem;
+      color: var(--warm-brown);
+      letter-spacing: 0.06em;
+    }
+
+    @media (max-width: 480px) {
+      header { padding: 2.5rem 1rem 1.5rem; }
+      main { padding: 0 1rem 3rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Die Bücher-Stube im Kloster Knechtsteden</h1>
+    <span class="ornament">✦ &nbsp; ✦ &nbsp; ✦</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p>
+        Auf halber Strecke zwischen Köln und Düsseldorf – an der Autobahn 57 (Abfahrt Dormagen)
+        liegt das Kloster Knechtsteden. Ein Ort der Ruhe und Erholung umgeben von einem großen Mischwald.
+        Im Zentrum die altehrwürdige romanische Kirche aus dem 12.&nbsp;Jahrhundert.
+      </p>
+      <p>
+        Eine Stube voller Bücher, die dem Kloster laufend geschenkt werden,
+        lädt ein zur Rast für Herz und Hirn.
+      </p>
+    </section>
+
+    <div class="divider"><span>✦</span></div>
+
+    <div class="photo-block">
+      <img src="Bücherstube.JPG" alt="Innenansicht der Bücher-Stube im Kloster Knechtsteden – Bücherregale, gemütliche Sitzmöbel und Besucherinnen beim Stöbern" />
+      <p class="photo-caption">Die Bücher-Stube · Kloster Knechtsteden</p>
+    </div>
+
+    <div class="divider"><span>✦</span></div>
+
+    <section class="body-text">
+      <p>
+        Hier kann man in Büchern für Jung und Alt stöbern und sich in gemütlicher Atmosphäre
+        mit einem Buch und/oder einer Tasse Kaffee aus dem Klosterladen ausruhen.
+        Gefällt Ihnen ein Buch, nehmen Sie es mit und hinterlassen Sie dem Kloster
+        eine Spende zur Erhaltung des Klosters Knechtsteden.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    Kloster Knechtsteden &nbsp;·&nbsp; 41540 Dormagen &nbsp;·&nbsp; An der Autobahn 57
+  </footer>
+
+</body>
+</html>
